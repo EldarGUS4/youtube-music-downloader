@@ -25,7 +25,7 @@ A web service for downloading music from YouTube videos.
 
 ## Screenshots
 
-> *Coming soon*
+![Main Page](screenshots/main-page.png)
 
 ## Contact
 
